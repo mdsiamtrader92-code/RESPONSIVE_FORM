@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+</body>
+</html>
+<body>
+
+<div class="form-container">
+    <h2>রেজিস্ট্রেশন করুন</h2>
+    <form action="#" method="POST">
+        
+        <!-- নাম ফিল্ড -->
+        <div class="form-group">
+            <label for="name">পূর্ণ নাম:</label>
+            <input type="text" id="name" name="name" placeholder="আপনার নাম লিখুন" required>
+        </div>
+
+        <!-- ইমেল ফিল্ড -->
+        <div class="form-group">
+            <label for="email">ইমেল ঠিকানা:</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+        </div>
+
+        <!-- ফোন নম্বর ফিল্ড -->
+        <div class="form-group">
+            <label for="phone">ফোন নম্বর:</label>
+            <input type="tel" id="phone" name="phone" placeholder="০১৭XXXXXXXX" required>
+        </div>
+
+        <!-- পাসওয়ার্ড ফিল্ড -->
+        <div class="form-group">
+            <label for="password">পাসওয়ার্ড:</label>
+            <input type="password" id="password" name="password" placeholder="একটি স্ট্রং পাসওয়ার্ড দিন" required>
+        </div>
+
+        <!-- জেন্ডার ফিল্ড -->
+        <div class="gender-group">
+            <label>লিঙ্গ:</label>
+            <div class="gender-options">
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male" style="display:inline; font-weight:normal;">পুরুষ</label>
+                
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female" style="display:inline; font-weight:normal;">মহিলা</label>
+            </div>
+        </div>
+
+        <!-- দেশ/শহর সিলেকশন -->
+        <div class="form-group">
+            <label for="city">শহর:</label>
+            <select id="city" name="city">
+                <option value="dhaka">ঢাকা</option>
+                <option value="chittagong">চট্টগ্রাম</option>
+                <option value="rajshahi">রাজশাহী</option>
+                <option value="khulna">খুলনা</option>
+                <option value="sylhet">সিলেট</option>
+            </select>
+        </div>
+
+        <!-- সাবমিট বাটন -->
+        <button type="submit" class="submit-btn">নিবন্ধন করুন</button>
+
+    </form>
+</div>
+
+</body>
+</html>
